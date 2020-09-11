@@ -6,9 +6,11 @@ Suppose it is an internal analysis and the IP is 192.168.0.102 and that, in addi
 
 So we already know the IP in advance and also that the port we want to evaluate is active, we can then run Vimana as follows:
 
-vimana run --module DMT --target 192.168.0.102 --port 8000 --verbose --debug
+`vimana run --module dmt --target 192.168.0.102 --port 8000 --verbose --debug`
 
 If there is nothing that can be done by the siddhi, an informational message about it will be displayed. If any, the initial panel will be presented with some information about the target, as below:
+
 ![](https://github.com/s4dhul4bs/vimana-framework/blob/master/resources/imgs/vimana_initial_board.png)
 
 **`Multi-Target`**
+in progress...
