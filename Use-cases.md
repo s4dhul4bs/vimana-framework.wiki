@@ -1,6 +1,9 @@
 ## Content
-[ Scoping settings. ](#set_scope)
-<br><br><br>
+1. [ Scoping settings. ](#set_scope)
+2. [ Analyzing a Django Application. ](#running_dmt)
+
+<br><br>
+
 <a name="set_scope"></a>
 ### Scope settings
 
@@ -17,6 +20,7 @@ So we already know the IP in advance and also that the port we want to evaluate 
 If there is nothing that can be done by the siddhi, an informational message about it will be displayed. If any, the initial panel will be presented with some information about the target, as below:
 
 ![](https://github.com/s4dhul4bs/vimana-framework/blob/master/resources/imgs/vimana_initial_board.png)
+<br><br>
 
 
 **`Multi-Target`** `(--target-list option)`
@@ -26,6 +30,7 @@ In another scenario, you have some IPs and ports to check:
 `python3 vimana.py run --module dmt --target-list 192.168.0.1,172.18.0.1,192.168.1.119 --port-list 8000,9999,9001`
 
 ![](https://github.com/s4dhul4bs/vimana-framework/blob/master/resources/imgs/vimana_run_multitarget.png)
+<br><br>
 
 
 **`Multi-Target`** `(--nmap-xml option)`
@@ -35,9 +40,12 @@ Now imagine a scenario where you have entire ranges to analyze and you don't kno
 `python3 vimana.py run --module dmt --nmap-xml nmap_results.xml`
 
 ![](https://github.com/s4dhul4bs/vimana-framework/blob/master/resources/imgs/multitarget-nmap-xml.png)
+<br><br>
 
-
+**`Other scoping options`** 
 In addition to the above options, vimana also supports other options for scoping:
 
 ![](https://github.com/s4dhul4bs/vimana-framework/blob/master/resources/imgs/scope-definition-options1.png)
 
+<a name="running_dmt"></a>
+### Analyzing a Django Application
