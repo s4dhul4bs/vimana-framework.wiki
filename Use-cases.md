@@ -1,3 +1,9 @@
+## Content
+[ Scoping settings. ](#set_scope)
+<br><br><br>
+<a name="set_scope"></a>
+### Scope settings
+
 **`One-Shot-Target`** `(--target option)`
 
 Well, imagine that you are conducting an intrusion test and in the midst of all the uproar you end up finding a target in which no vulnerabilities were pointed out, but even so, as a good sniper, it left you a little smell[ing?] a rat.
