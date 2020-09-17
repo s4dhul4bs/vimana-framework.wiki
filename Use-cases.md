@@ -7,6 +7,14 @@
 <a name="set_scope"></a>
 ### Scope settings
 
+The framework supports some options for configuring the scope against which the chosen siddhi will run. Below are the main options.
+
+Before that, a note: Vimana is not a portscanner, so the best option, especially when the number of targets is very large, is always to scan with nmap by exporting the result to XML, which will be passed as an argument for Vimana via the --nmap-xml <nmap_results.xml> option: 
+
+`python3 vimana.py run --module dmt --nmap-xml scan_result.xml`
+
+An example of nmap's XML scope configuration is shown below, in the item **`Multi-Target`**` (--nmap-xml option) `
+<br><br><br>
 **`One-Shot-Target`** `(--target option)`
 
 Well, imagine that you are conducting an intrusion test and in the midst of all the uproar you end up finding a target in which no vulnerabilities were pointed out, but even so, as a good sniper, it left you a little smell[ing?] a rat.
