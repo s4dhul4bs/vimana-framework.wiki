@@ -2,7 +2,7 @@
 1. [ Scoping settings. ](#set_scope)
 2. [ Analyzing a Django Application. ](#running_dmt)
 
-<br><br>
+<br>
 
 <a name="set_scope"></a>
 ### Scope settings
