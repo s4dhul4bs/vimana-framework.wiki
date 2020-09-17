@@ -29,3 +29,9 @@ Now imagine a scenario where you have entire ranges to analyze and you don't kno
 `python3 vimana.py run --module dmt --nmap-xml nmap_results.xml`
 
 ![](https://github.com/s4dhul4bs/vimana-framework/blob/master/resources/imgs/multitarget-nmap-xml.png)
+
+
+In addition to the above options, vimana also supports other options for scoping:
+
+![](https://github.com/s4dhul4bs/vimana-framework/blob/master/resources/imgs/scope-definition-options1.png)
+
