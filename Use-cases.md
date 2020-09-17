@@ -13,4 +13,9 @@ If there is nothing that can be done by the siddhi, an informational message abo
 ![](https://github.com/s4dhul4bs/vimana-framework/blob/master/resources/imgs/vimana_initial_board.png)
 
 **`Multi-Target`**
-in progress...
+
+In another scenario, you have some IPs and ports to check:
+
+`python3 vimana.py run --module dmt --target-list 192.168.0.1,172.18.0.1,192.168.1.119 --port-list 8000,9999,9001`
+
+![](https://github.com/s4dhul4bs/vimana-framework/blob/master/resources/imgs/vimana_run_multitarget.png)
