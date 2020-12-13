@@ -119,3 +119,6 @@ In the future this can serve to guide attacks where it is necessary to have a se
 ### Results presentation
 
 Once the result collected by the chosen siddhi and the siddhis invoked by him during the analysis has been successfully executed, they will be consolidated in a report for presentation via terminal. The sections of this report can be used interactively at the final prompt. Here is an example of what an analysis report looks like in this version:
+
+![](https://github.com/s4dhul4bs/vimana-framework/blob/master/resources/imgs/results_on_reporter1.png)
+
