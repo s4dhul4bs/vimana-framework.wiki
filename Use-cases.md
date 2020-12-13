@@ -68,15 +68,26 @@ One of the tests performed in this step is the enumeration of directories, endpo
 
 In the present context, in a Django application with DEBUG true, a plugin such as DMT (Django Misconfiguration Tracker) identifies with a single request which are the root URL Patterns of the application:
 
-![](https://github.com/s4dhul4bs/vimana-framework/blob/master/resources/imgs/root_url_patterns_on_dmt1.png)
+![](https://github.com/s4dhul4bs/vimana-framework/blob/master/resources/imgs/root_patterns_on_dmt1.png)
 
 And from there it performs the mapping through NoReverseMatch and
 "expanding" these initial patterns to identify new URLs and data input endpoints under user control.
 
 ![](https://github.com/s4dhul4bs/vimana-framework/blob/master/resources/imgs/expanded_patterns_on_dmt1.png)
 
-After this mapping, the DMT then invokes the application fuzzer, DJunch scoping the URLs initially identified. From this, the fuzzer will create a new scope with data of random types performing random tests alternating data types, directories, files and headers to identify exceptions. Example of an exception identified by DJunch:
+In this step, if the vimana module was executed with the debug option, some extra information is presented during the analysis, as in the case below where djmimic tries to reproduce the urls.py file for each identified application:
+
+![](https://github.com/s4dhul4bs/vimana-framework/blob/master/resources/imgs/djmimic_app_urls_on_dmt1.png)
+
+
+After this mapping, the DMT then invokes the application fuzzer, DJunch scoping the URLs initially identified. From this, the fuzzer will create a new scope with data of random types performing random tests alternating data types, directories, files and headers to identify exceptions:
+
+![](https://github.com/s4dhul4bs/vimana-framework/blob/master/resources/imgs/scope_build_on_djunch2.png)
+
+
+Example of an exception identified by DJunch:
 
 ![](https://github.com/s4dhul4bs/vimana-framework/blob/master/resources/imgs/exception_discovery_on_djunch1.png)
 
+In addition, the code snippets for each module involved in the traceback are reassembled for further analysis.
 
