@@ -1,5 +1,5 @@
 ## Content
-1. [ Scoping settings. ](#set_scope)
+1. [ Scope settings. ](#set_scope)
 2. [ Analyzing a Django Application. ](#running_dmt)
 3. [ Results presentation.. ](#presentation)
 
@@ -91,7 +91,7 @@ Example of an exception identified by DJunch:
 
 ![](https://github.com/s4dhul4bs/vimana-framework/blob/master/resources/imgs/exception_discovery_on_djunch1.png)
 
-In addition, the code snippets for each module involved in the traceback are reassembled for further analysis with identification of the triggers of each module and the objects and local variables:
+In addition, the code snippets for each module involved in the traceback are reassembled for further analysis with identification of the triggers of each module and the objects and local variables, in some cases. Once these sections are loaded in the tool, manual and SAST code review can be performed, in addition to the identification of vulnerable modules and libraries and mapping of the application logic:
 
 ![](https://github.com/s4dhul4bs/vimana-framework/blob/master/resources/imgs/traceback_code_snippet_on_djunch1.png)
 
@@ -117,4 +117,5 @@ In the future this can serve to guide attacks where it is necessary to have a se
 
 <a name="#presentation"></a>
 ### Results presentation
-...
+
+Once the result collected by the chosen siddhi and the siddhis invoked by him during the analysis has been successfully executed, they will be consolidated in a report for presentation via terminal. The sections of this report can be used interactively at the final prompt. Here is an example of what an analysis report looks like in this version:
