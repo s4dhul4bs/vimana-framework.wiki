@@ -98,5 +98,6 @@ The last section of the presentation of a real-time exception is the Django appl
 
 ![](https://github.com/s4dhul4bs/vimana-framework/blob/master/resources/imgs/environment_on_djunch1.png)
 
+Exceptions already identified with the same triggers are only counted in the occurrences of the item in question, as below:
 
-continue...
+![](https://github.com/s4dhul4bs/vimana-framework/blob/master/resources/imgs/duplicated_exception_on_djunch1.png)
