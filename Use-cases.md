@@ -1,6 +1,7 @@
 ## Content
 1. [ Scoping settings. ](#set_scope)
 2. [ Analyzing a Django Application. ](#running_dmt)
+3. [ Results presentation.. ](#presentation)
 
 <br>
 
@@ -101,3 +102,19 @@ The last section of the presentation of a real-time exception is the Django appl
 Exceptions already identified with the same triggers are only counted in the occurrences of the item in question, as below:
 
 ![](https://github.com/s4dhul4bs/vimana-framework/blob/master/resources/imgs/duplicated_exception_on_djunch1.png)
+
+In addition, configuration issues [that are not dependent on DEBUG true] are also identified:
+![](https://github.com/s4dhul4bs/vimana-framework/blob/master/resources/imgs/csrf_failure_view_on_djunch1.png)
+
+There are still situations where the server's response, even without exception, can allow us to infer that there was an internal error:
+![](https://github.com/s4dhul4bs/vimana-framework/blob/master/resources/imgs/request_failure_on_djunch1.png)
+
+List of traceback objects:
+
+![](https://github.com/s4dhul4bs/vimana-framework/blob/master/resources/imgs/django_traceback_objects_on_djunch1.png)
+
+In the future this can serve to guide attacks where it is necessary to have a sense of where a particular object of a triggered exception was allocated on the server.
+
+<a name="#presentation"></a>
+### Results presentation
+...
