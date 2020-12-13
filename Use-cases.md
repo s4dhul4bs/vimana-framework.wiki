@@ -55,6 +55,7 @@ In addition to the above options, vimana also supports other options for scoping
 
 ![](https://github.com/s4dhul4bs/vimana-framework/blob/master/resources/imgs/scope-definition-options1.png)
 
+
 <a name="running_dmt"></a>
 ### Analyzing a Django Application
 
@@ -98,4 +99,4 @@ The last section of the presentation of a real-time exception is the Django appl
 ![](https://github.com/s4dhul4bs/vimana-framework/blob/master/resources/imgs/environment_on_djunch1.png)
 
 
-
+continue...
