@@ -1,1 +1,1 @@
-Welcome to the vimana-framework wiki!
+Here you will find use cases, siddhis characteristics, challenges, ideas, how to write plugins, current and future developments about Vimana.
