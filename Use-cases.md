@@ -77,7 +77,7 @@ And from there it performs the mapping through NoReverseMatch and
 
 In this step, if the vimana module was executed with the debug option, some extra information is presented during the analysis, as in the case below where djmimic tries to reproduce the urls.py file for each identified application:
 
-![](https://github.com/s4dhul4bs/vimana-framework/blob/master/resources/imgs/djmimic_app_urls_on_dmt1.png)
+![](https://github.com/s4dhul4bs/vimana-framework/blob/master/resources/imgs/noreversematch_on_dmt1.png)
 
 
 After this mapping, the DMT then invokes the application fuzzer, DJunch scoping the URLs initially identified. From this, the fuzzer will create a new scope with data of random types performing random tests alternating data types, directories, files and headers to identify exceptions:
@@ -89,5 +89,13 @@ Example of an exception identified by DJunch:
 
 ![](https://github.com/s4dhul4bs/vimana-framework/blob/master/resources/imgs/exception_discovery_on_djunch1.png)
 
-In addition, the code snippets for each module involved in the traceback are reassembled for further analysis.
+In addition, the code snippets for each module involved in the traceback are reassembled for further analysis with identification of the triggers of each module and the objects and local variables:
+
+![](https://github.com/s4dhul4bs/vimana-framework/blob/master/resources/imgs/traceback_code_snippet_on_djunch1.png)
+
+The last section of the presentation of a real-time exception is the Django application environment, the collections made in these fields and in the source code, can contain a lot of important information such as hardcoded passwords in the code, plain text passwords in environment variables, tokens , api keys, usernames, IPs, emails, URL hooks and so on. This information will later be analyzed and correlated by the abduct command (still under development), which will be responsible for crossing the information of an analysis and providing a scenario with possible attack vectors:
+
+![](https://github.com/s4dhul4bs/vimana-framework/blob/master/resources/imgs/environment_on_djunch1.png)
+
+
 
