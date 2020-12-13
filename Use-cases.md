@@ -126,3 +126,9 @@ Environment variables separated by category and overview of issues identified fr
 
 ![](https://github.com/s4dhul4bs/vimana-framework/blob/master/resources/imgs/results_on_reporter2.png)
 
+As has been said, from the fuzzer identification of Django's version (DJunch invoked by DMT), other siddhis are called to look for security tickets:
+![](https://github.com/s4dhul4bs/vimana-framework/blob/master/resources/imgs/security_tickets_on_reporter1.png)
+
+And also by CVEs:
+![](https://github.com/s4dhul4bs/vimana-framework/blob/master/resources/imgs/cves_on_reporter1.png)
+
