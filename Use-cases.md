@@ -122,3 +122,7 @@ Once the result collected by the chosen siddhi and the siddhis invoked by him du
 
 ![](https://github.com/s4dhul4bs/vimana-framework/blob/master/resources/imgs/results_on_reporter1.png)
 
+Environment variables separated by category and overview of issues identified from the siddhi analysis and the version of the Framework:
+
+![](https://github.com/s4dhul4bs/vimana-framework/blob/master/resources/imgs/results_on_reporter2.png)
+
