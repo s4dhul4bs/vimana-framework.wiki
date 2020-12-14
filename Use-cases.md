@@ -28,7 +28,7 @@ So we already know the IP in advance and also that the port we want to evaluate 
 
 If there is nothing that can be done by the siddhi, an informational message about it will be displayed. If any, the initial panel will be presented with some information about the target, as below:
 
-![](https://github.com/s4dhul4bs/vimana-framework/blob/master/resources/imgs/vimana_initial_board.png)
+![](https://github.com/s4dhul4bs/vimana-framework/blob/master/resources/imgs/vimana_initial_board2.png)
 <br><br>
 
 
@@ -126,7 +126,7 @@ Environment variables separated by category and overview of issues identified fr
 
 ![](https://github.com/s4dhul4bs/vimana-framework/blob/master/resources/imgs/results_on_reporter2.png)
 
-Exceptions identified detailing the number of environment variables, local variables, lines, number of occurrences, etc:
+Exceptions identified detailing the number of environment variables, local variables, lines, number of occurrences, issues references and associated vulnerabilities:
 
 ![](https://github.com/s4dhul4bs/vimana-framework/blob/master/resources/imgs/exceptions_on_reporter1.png)
 
@@ -137,3 +137,4 @@ As has been said, from the fuzzer identification of Django's version (DJunch inv
 And also by CVEs:
 ![](https://github.com/s4dhul4bs/vimana-framework/blob/master/resources/imgs/cves_on_reporter1.png)
 
+The next step is to interact with the issues identified by the plugins during the analysis:
