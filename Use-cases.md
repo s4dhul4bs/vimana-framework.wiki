@@ -48,7 +48,7 @@ In another scenario, you have some IPs and ports to check:
 Now imagine a scenario where you have entire ranges to analyze and you don't know the hosts ups or the open ports in each one beforehand. In this case, the best approach is to perform a scan with nmap and pass only the result in XML to Vimana. This point is important, because as already mentioned in the repository, it is important to know where each tool comes in and Vimana does not intend to be a port or vulnerability scanner, so whenever the scope is undefined and there are integer ranges for sweeping, this is always the best option:
 
 `python3 vimana.py run --module dmt --nmap-xml nmap_results.xml`
-![](https://github.com/s4dhul4bs/vimana-framework/blob/master/resources/imgs/multitarget-nmap-xml.png)
+![](https://github.com/s4dhul4bs/vimana-framework/blob/master/resources/imgs/multitarget-nmap-xml2.png)
 <br><br>
 
 **`Other scoping options`** 
