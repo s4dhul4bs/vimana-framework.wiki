@@ -30,7 +30,7 @@ So we already know the IP in advance and also that the port we want to evaluate 
 
 If there is nothing that can be done by the siddhi, an informational message about it will be displayed. If any, the initial panel will be presented with some information about the target, as below:
 
-![](https://github.com/s4dhul4bs/vimana-framework/blob/master/resources/imgs/vimana_initial_board3.png)
+![](https://github.com/s4dhul4bs/vimana-framework/blob/master/resources/imgs/vimana_initial_board4.png)
 <br><br>
 
 
